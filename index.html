@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Null Reject BI</title>
+<meta name="claude:search" content="Company website for Null Reject BI, a small data studio that checks whether AI assistants like ChatGPT and Gemini recommend local contractors, and fixes the listings and website content that keep them out. Shows a study of San Francisco roofers, how the service works, pricing and FAQ. A one-page small-business site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#eef3ef);--mute:light-dark(#4a4f4c,#a7b4ad);--em:#00a86b;--emd:light-dark(#00875a,#2fd496);--pink:light-dark(#ffd6e0,#3a1f27);--line:light-dark(#0b0b0b,#2b3d34);--panel:light-dark(#f4f6f5,#0b2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,44px);max-width:22ch}
+p{margin:0;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.small{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:18px max(5vw,16px);border-bottom:2px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-weight:500}
+nav ul a{text-decoration:none;display:inline-block;padding:10px 0}
+nav ul a:hover{text-decoration:underline}
+</style>
+<nav>
+  <a class="logo" href="#top" aria-label="Null Reject BI home">
+    <svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" fill="#00a86b"/><circle cx="15" cy="15" r="7.5" fill="none" stroke="#0b0b0b" stroke-width="3"/><line x1="7" y1="23" x2="23" y2="7" stroke="#0b0b0b" stroke-width="3"/></svg>
+    Null Reject BI
+  </a>
+  <ul>
+    <li><a href="#study">The study</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">Questions</a></li>
+  </ul>
+</nav>
+
+<style>
+#top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);border-bottom:2px solid var(--line)}
+.hero-l{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;gap:22px;justify-content:center}
+.hero-l h1{font-size:clamp(34px,4.6vw,54px)}
+.hero-l p{font-size:19px;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+.hero-r{margin:0;background:var(--em);color:#04140d;padding:clamp(28px,4vw,56px) max(4vw,16px);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.hero-r h3{font-size:18px;font-weight:700}
+.chart{display:flex;align-items:flex-end;gap:3px;height:220px;border-bottom:2px solid #04140d;padding-top:28px;position:relative}
+.chart i{flex:1 1 0;background:#04140d;display:block;min-height:3px}
+.chart i.z{background:transparent;border-top:3px solid #04140d;opacity:.45}
+.tag{position:absolute;font-size:14px;font-weight:700;background:#ffd6e0;padding:4px 8px;line-height:1.2}
+.legend{display:flex;justify-content:space-between;font-size:14px;font-weight:500;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){#top{grid-template-columns:1fr}}
+</style>
+<header id="top">
+  <div class="hero-l">
+    <h1>When homeowners ask ChatGPT for a roofer, most good roofers never come up.</h1>
+    <p>Null Reject BI checks what AI assistants say about your business, finds why you're left out, and fixes it. We start with roofers in San Francisco and the East Bay.</p>
+    <div class="cta">
+      <a class="btn main" href="#how">See how it works</a>
+      <a class="btn" href="#study">Read the SF study</a>
+    </div>
+  </div>
+  <figure class="hero-r" aria-label="Chart of how often ChatGPT named each of 41 San Francisco roofers">
+    <h3>How often ChatGPT named each of 41 SF roofers, out of 20 homeowner questions</h3>
+    <div class="chart" id="chart"></div>
+    <div class="legend"><span>Most named</span><span>24 roofers: never named</span></div>
+    <p class="small" style="color:#04140d">Our test, December 2026. Each bar is one roofer found on Google Maps.</p>
+  </figure>
+</header>
+
+<style>
+#study{background:var(--pink)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:2px solid var(--line)}
+.figs div{padding:22px 22px 6px 0;border-right:2px solid var(--line);margin-right:22px}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font-size:clamp(40px,6vw,68px);line-height:1;font-weight:800}
+.figs span{display:block;margin-top:8px;max-width:28ch}
+.study-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px}
+@media(max-width:760px){.figs{grid-template-columns:1fr}.figs div{border-right:0;border-bottom:2px solid var(--line);margin-right:0}.study-body{grid-template-columns:1fr}}
+</style>
+<section class="band" id="study">
+  <div class="wrap">
+    <h2>Two of every three well-reviewed SF roofers were invisible to ChatGPT.</h2>
+    <div class="figs">
+      <div><b>20 of 30</b><span>roofers rated 4.7+ with 10+ Google reviews were never named by ChatGPT</span></div>
+      <div><b>3</b><span>roofers were each named in half of ChatGPT's answers</span></div>
+      <div><b>606</b><span>Google reviews for the most-reviewed roofer in our list, which neither ChatGPT nor Gemini named once</span></div>
+    </div>
+    <div class="study-body">
+      <p>We asked ChatGPT 20 questions a San Francisco homeowner might ask, like "I have a roof leak, who should I call?", and asked Gemini 7 of them. Then we compared every answer with 41 roofers listed on Google Maps.</p>
+      <p>Good reviews weren't enough. Gemini's favorite had 19 Google reviews; several companies ChatGPT recommended had almost none on Google, so it was clearly reading other sources. That's where most fixes are: listings outside Google, the words on your own site, and how you answer reviews.</p>
+    </div>
+    <p class="small" style="margin-top:24px">AI answers change from run to run, so treat any single test as a snapshot. About half of consumers now use an AI tool to research local businesses (SOCi Local Discovery Index, 2026).</p>
+  </div>
+</section>
+
+<style>
+#how{border-top:2px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border:2px solid var(--line)}
+.steps article{padding:26px;border-right:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.steps article:last-child{border-right:0}
+.steps h3{font-size:24px}
+.steps .n{font-weight:800;color:var(--emd);font-size:15px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.steps article{border-right:0;border-bottom:2px solid var(--line)}.steps article:last-child{border-bottom:0}}
+</style>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>We test, we fix, then we keep checking.</h2>
+    <div class="steps">
+      <article><span class="n">Step one · free</span><h3>Your results</h3><p>Every question we asked, which roofers each AI named instead of you, and the three changes we'd make first.</p></article>
+      <article><span class="n">Step two</span><h3>Audit and fixes</h3><p>We check your listings on the directories AI assistants draw from, correct names, addresses and service areas, add the service and neighborhood pages your site is missing, and draft replies to your reviews for you to approve.</p></article>
+      <article><span class="n">Step three</span><h3>Monthly tracking</h3><p>We rerun the questions every two weeks and send a one-page score: how often you were named, by which assistant, and what changed.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+#pricing{background:var(--panel);border-top:2px solid var(--line)}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.price{background:var(--bg);border:2px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:10px}
+.price.hi{background:var(--em);color:#04140d;border-color:#04140d}
+.price b{font-size:44px;line-height:1;font-weight:800}
+.price h3{font-size:20px}
+.price ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:820px){.prices{grid-template-columns:1fr}}
+</style>
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2>Flat prices. No contracts.</h2>
+    <div class="prices">
+      <div class="price"><h3>Results report</h3><b>$0</b><p>Your questions, who was named, and the first three fixes.</p></div>
+      <div class="price hi"><h3>Audit and fixes</h3><b>$297</b><p>One-time. Founding price of $149 for our first three Bay Area clients.</p><ul><li>Listing check and corrections</li><li>Website service and area pages</li><li>Review reply drafts</li><li>Before and after test</li></ul></div>
+      <div class="price"><h3>Monthly tracking</h3><b>$249<span style="font-size:18px">/mo</span></b><p>Twice-monthly retest, score report and ongoing fixes. Cancel any month.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#about{border-top:2px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px}
+#about .wrap{max-width:none}
+@media(max-width:820px){#about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about">
+  <h2>A small data studio, not an agency.</h2>
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <p>Null Reject BI is run by Powell Dang, a data science student at UCLA. The name comes from statistics: you test an assumption, and when the data says otherwise, you reject it. "Good reviews are enough" is one of those assumptions.</p>
+    <p>We build data tools for trades businesses. AI visibility for contractors is the first one.</p>
+    <p><a href="https://henglongdang.github.io/home/">See Powell's research and portfolio</a></p>
+  </div>
+</section>
+
+<style>
+#faq{background:var(--ink);color:var(--bg)}
+#faq h2{color:var(--bg)}
+details{border-top:2px solid color-mix(in srgb,var(--bg) 40%,transparent);padding:18px 0}
+details:last-of-type{border-bottom:2px solid color-mix(in srgb,var(--bg) 40%,transparent)}
+summary{font-weight:700;font-size:19px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+summary:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+details p{margin-top:10px;opacity:.85}
+.faqs{margin-top:32px;max-width:860px}
+</style>
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions owners ask us</h2>
+    <div class="faqs">
+      <details><summary>Can you guarantee ChatGPT will recommend me?</summary><p>No, and be wary of anyone who does. AI answers vary from run to run. We promise the work: listings corrected, pages published, reviews answered. Then we show you the before and after scores.</p></details>
+      <details><summary>Isn't this just SEO?</summary><p>It overlaps, but it isn't the same. ChatGPT often reads directories and review sites outside Google. In our test, ranking well on Google Maps didn't predict being recommended.</p></details>
+      <details><summary>Do I need to give you my passwords?</summary><p>No. You approve each change. For listings that need your login, we send you the exact text to paste, or we screen-share while you click.</p></details>
+      <details><summary>How long does it take to see a change?</summary><p>Fixes go live within a week. AI assistants pick up changes on their own schedule, usually over several weeks, which is why we retest every two weeks.</p></details>
+      <details><summary>How do I pay?</summary><p>By PayPal invoice after we agree on the work. Nothing is charged up front for the free results.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:2px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+</style>
+<footer class="band">
+  <a class="logo" href="#top" style="text-decoration:none;font-weight:800">Null Reject BI</a>
+  <p class="small">Email: <a href="mailto:nullrejectbi@gmail.com">nullrejectbi@gmail.com</a> · Study data: December 2026.</p>
+</footer>
+
+<script>
+{
+const counts=[10,10,10,8,7,4,4,3,2,2,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];
+const el=document.getElementById('chart');
+el.innerHTML=counts.map(c=>c?`<i style="height:${c*10}%" title="Named in ${c} of 20 answers"></i>`:`<i class="z" title="Never named"></i>`).join('')+
+'<span class="tag" style="left:0;top:0">3 roofers: named in 10 of 20</span>';
+}
+</script>
+</body>
+</html>
